@@ -1,0 +1,35 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="HTML , Tailwind CSS and JavaScript">
+    <meta name="description" content="Create Todo List by using HTML , Tailwind CSS and JavaScript">
+    <title>TODO APP</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="icon" href="./image/logo icon url.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <section class="relative flex justify-center items-center h-screen">
+        <video autoplay muted loop class="absolute top-0 left-0 w-full h-full object-cover">
+                 <source src="./video/roket.MP4" type="video/mp4">
+        </video>
+        <article class="box-container absolute bg-[rgba(223,212,212,0.2)] border-[1.5px] border-gray-300 backdrop-blur-md w-[370px] md:w-[500px] lg:w-[415px] p-5 rounded-xl shadow-2xl">
+            <h1 class="font-bold text-5xl text-emerald-500 text-center">TODO APP</h1>
+            <div class=" flex justify-center mt-5">
+                <input class="px-3 py-1 w-[80%] outline-none border-[2px] border-emerald-500 rounded-s-full" type="text" placeholder="write anything and hit enter to add">
+                <button class="btn-add text-white font-bold text-xl px-2 border-[2px] border-emerald-500 bg-emerald-500 rounded-e-full">ADD</button>
+            </div>
+            <div class=" w-full h-[1px] mt-5 bg-gray-300"></div>
+            <ul class="list mt-5 flex flex-col gap-4 justify-center items-center cursor-pointer">    
+            </ul>
+            <div class="w-full h-[1px] mt-5 bg-gray-300"></div>
+            <div class="counter mt-3 text-orange-300 text-lg">text</div>
+            <button type="submit" class=" btn-clearall bg-red-600 py-1 mt-5 text-white w-full font-bold text-lg uppercase rounded-sm border-[2px] border-red-700">Clear All</button>
+        </article>
+    </section>
+</body>
+<script src="./main.js"></script>
+</html>
